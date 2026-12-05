@@ -48,7 +48,7 @@ services:
 # ╚═╝     ╚═╝  ╚═╝ ╚═════╝  ╚══╝╚══╝ ╚══════╝╚═╝  ╚═╝╚═╝  ╚═╝╚═╝  ╚═
 
   prowlarr:
-    image: linuxserver/prowlarr:3.1.0.5799-ls170
+    image: linuxserver/prowlarr:3.1.0.5799-ls171
     container_name: prowlarr
     volumes:
       - ${ARRPATH}/Prowlarr/config:/config
@@ -131,7 +131,7 @@ services:
 # ╚══════╝╚═╝╚═════╝ ╚═╝  ╚═╝╚═╝  ╚═╝╚═╝  ╚═╝
 
   lidarr:
-    image: linuxserver/lidarr:3.1.6.5079-ls50
+    image: linuxserver/lidarr:3.1.6.5079-ls51
     container_name: lidarr
     volumes:
       - ${ARRPATH}/Lidarr/config:/config
