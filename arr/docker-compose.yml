@@ -90,7 +90,7 @@ services:
 # ╚═╝  ╚═╝╚═╝  ╚═╝╚═════╝ ╚═╝  ╚═╝╚═╝  ╚═╝╚═╝  ╚═╝                                              
 
   radarr:
-    image: linuxserver/radarr:7.1.2.11103-ls332
+    image: linuxserver/radarr:7.1.2.11103-ls333
     container_name: radarr
     volumes:
       - ${ARRPATH}/Radarr/config:/config
@@ -131,7 +131,7 @@ services:
 # ╚══════╝╚═╝╚═════╝ ╚═╝  ╚═╝╚═╝  ╚═╝╚═╝  ╚═╝
 
   lidarr:
-    image: linuxserver/lidarr:3.1.6.5079-ls54
+    image: linuxserver/lidarr:3.1.6.5079-ls55
     container_name: lidarr
     volumes:
       - ${ARRPATH}/Lidarr/config:/config
@@ -192,7 +192,7 @@ services:
 #  ╚══════╝╚═╝  ╚═╝╚═════╝ ╚═╝  ╚═══╝╚══════╝╚═════╝ ╚═════╝ 
 
   sabnzbd:
-    image: lscr.io/linuxserver/sabnzbd:5.2.0-ls287
+    image: lscr.io/linuxserver/sabnzbd:5.2.1-ls290
     container_name: sabnzbd
     volumes:
       - ${ARRPATH}/Sabnzbd/config:/config
